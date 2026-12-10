@@ -1,5 +1,9 @@
 ## Changelog
 
+### 2.2.24
+* Unify instana-agent-operator and helm chart version, going forward instana-agent helm charts will carry the same version as the instana-agent-operator
+* Pipeline refactoring
+
 ### 2.0.55
 * Deprecate `k8s_sensor.pollrate` in favour of `com.instana.plugin.kubernetes.poll_rate` in `agent.configuration_yaml`, which wins when both are set. `values.yaml` documents the allowed values (1, 5, 10, 20, 30 and 60 seconds).
 * Bump operator to v2.2.23:
