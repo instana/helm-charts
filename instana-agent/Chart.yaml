@@ -5,15 +5,13 @@ annotations:
     - name: Instana Helm charts
       url: https://github.com/instana/helm-charts
 apiVersion: v2
-appVersion: 2.2.24
+appVersion: 2.2.25
 description: Instana Agent for Kubernetes
 home: https://www.instana.com/
 icon: https://agents.instana.io/helm/stan-logo-2020.png
 maintainers:
 - email: felix.marx@ibm.com
   name: FelixMarxIBM
-- email: fredrik.gundersen@ibm.com
-  name: FredrikAtIBM
 - email: jefiyamj@ibm.com
   name: Jefiya-MJ
 - email: konrad.ohms@de.ibm.com
@@ -31,4 +29,4 @@ maintainers:
 name: instana-agent
 sources:
 - https://github.com/instana/helm-charts
-version: 2.2.24
+version: 2.2.25

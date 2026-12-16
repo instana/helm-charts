@@ -5672,6 +5672,12 @@ spec:
                           type: integer
                       type: object
                   type: object
+                nonRoot:
+                  description: NonRoot configures the agent to run as a non-root user.
+                  properties:
+                    enabled:
+                      type: boolean
+                  type: object
                 openshift:
                   description: |-
                     Set to `True` to indicate the Operator is being deployed in a OpenShift cluster. Provides a hint so that RBAC etc is

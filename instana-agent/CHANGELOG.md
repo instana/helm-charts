@@ -1,5 +1,9 @@
 ## Changelog
 
+### 2.2.25
+* Updated list of maintainers
+* Operator fixes, see matching operator [release page](https://github.com/instana/instana-agent-operator/releases)
+
 ### 2.2.24
 * Unify instana-agent-operator and helm chart version, going forward instana-agent helm charts will carry the same version as the instana-agent-operator
 * Pipeline refactoring
